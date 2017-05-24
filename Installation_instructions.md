@@ -1,4 +1,4 @@
-Generic installation instructions can be found [in our README](https://github.com/CCPPETMR/CCPPETMR_VM/blob/master/README.md).
+Generic installation instructions can be found [in our INSTALL.md](https://github.com/CCPPETMR/CCPPETMR_VM/blob/master/INSTALL.md).
 
 A few extra notes:
 * If your VirtualBox is too old, you might experience problems with networking etc. Please use at least 5.0.40.
