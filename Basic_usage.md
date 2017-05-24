@@ -1,6 +1,6 @@
 # Using VirtualBox
 The main VirtualBox documentation is [here](https://www.virtualbox.org/wiki/End-user_documentation). Hopefully it's
-rather straightforward however. A few things is that once the machine is running, you can use the "View" menu
+rather straightforward however. For instance, once the machine is running, you can use the "View" menu
 to set a scale factor if the font is too large or too small, and that you can resize the window. This should resize your Ubuntu desktop accordingly.
 
 # Gnome 3
