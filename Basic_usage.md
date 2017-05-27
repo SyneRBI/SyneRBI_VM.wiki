@@ -4,6 +4,8 @@ The main VirtualBox documentation is [here](https://www.virtualbox.org/wiki/End-
 rather straightforward however. For instance, once the machine is running, you can use the "View" menu
 to set a scale factor if the font is too large or too small, and that you can resize the window. This should resize your Ubuntu desktop accordingly.
 
+The CCP PETMR VM is configured as an Ubuntu machine with a single user 'sirfuser' with password 'virtual'.
+
 VirtualBox Guest Additions (VGA) are used to let the VM integrate a bit more with your "host" OS, for instance to allow
 copy-pasting between your host and guest. We have these installed in the CCPPETMR VM but you will probably have to update them to match your version of VirtualBox. We have provided a utility for this. In a terminal in your VM (see next section on how to open one), type
 
