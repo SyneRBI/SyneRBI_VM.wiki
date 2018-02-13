@@ -6,3 +6,4 @@ You can use CCPPETMR Virtual Machine as a Gadgetron server if you cannot install
 
 * Open a new Linux terminal on VM and type 'gadgetron' there.
 
+This will enable you to run SIRF MR demos on your computer.
