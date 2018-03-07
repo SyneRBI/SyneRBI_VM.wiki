@@ -34,6 +34,12 @@ When you want to get a new version of SIRF, type the following in a terminal
 
      update_VM.sh
 
+This scripts has some additional options for advanced usage only. For instance, if you
+are a developer and want to use the latest version of the CCP PETMR SuperBuild and want
+to run 10 build processes simultaneously, you could do
+
+     update_VM.sh -t master -j 10
+
 # Running SIRF
 We need 2 things: the gadgetron server needs to run, and we need a python client.
 ## Starting gadgetron
