@@ -73,7 +73,7 @@ You should then be able to get going by using the menus etc. More information is
 http://www.southampton.ac.uk/~fangohr/blog/spyder-the-python-ide.html from which we quote some text here:
 
 Useful shortcuts in the Spyder editor (these are in Windows-style, including the usual copy-paste shortcuts Left-CTRL-C and Left-CTRL-V):
-- `F9` executes the currently highlighted code.
+- `F9` executes the currently highlighted code (NOTE: your first executed piece should include all lines from the first to the line `args = docopt(__doc__, version=__version__)`).
 - `LEFT-CTRL + <RETURN>` executes the current cell (menu entry Run -> Run cell). A cell is defined as the code between two lines which start with the agreed tag #%%.
 - `SHIFT + <RETURN>` executes the current cell and advances the cursor to the next cell (menu entry Run -> Run cell and advance).
 - `TAB` tries to complete the word/command you have just typed.
