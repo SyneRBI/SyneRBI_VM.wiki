@@ -4,5 +4,6 @@
 * [[Basic usage of the VM|Basic-usage]]
 * [[Getting started with SIRF on the VM|Getting-started-with-SIRF]]
 * [[Extending the VM to full STIR|Extending-the-VM-to-full-STIR]]
+* [[Using the VM as a Gadgetron server|Using-VM-as-a-Gadgetron-server]
 
 
