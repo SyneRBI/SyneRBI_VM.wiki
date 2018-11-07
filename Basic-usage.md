@@ -30,12 +30,13 @@ We ship the VM with a minimal set of applications. If you want, you can expand t
 Note that you can change keyboard-type by clicking on the relevant icon in the top-right of the VM.
 
 # Updating your VM
-When you want to get a new version of SIRF, type the following in a terminal
+When you want to get a new version of our software that is installed on the VM
+(not the Ubuntu software), type the following in a terminal
 
      update_VM.sh
 
 This scripts has some additional options for advanced usage only. For instance, if you
-are a developer and want to use the latest version of the CCP PETMR SuperBuild and want
+are a developer and want to use the latest version of the software and want
 to run 10 build processes simultaneously, you could do
 
      update_VM.sh -t master -j 10
