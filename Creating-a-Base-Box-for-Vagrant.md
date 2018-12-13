@@ -20,6 +20,10 @@ I downloaded the minimal iso for an Ubuntu 18.04 LTS from http://archive.ubuntu.
 Insert the iso and boot the machine. Configure the machine. Do not install any software.
 
 ### SSH 
+
+```bash
+sudo apt-get install openssh-server
+```
 * One must create a user `vagrant/vagrant`
 * One can use an [insecure keypair](https://www.vagrantup.com/docs/boxes/base.html#quot-vagrant-quot-user) for Vagrant to connect passwordless to the VM. This keypair will be updated to a new one. 
 * The public rsa for the insecure keypair can be downloaded here https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant.pub
@@ -36,4 +40,18 @@ rm /tmp/EMPTY
 
 ### VirtualBox Guest Additions
 
+It's time to add the VGA! 
 https://www.vagrantup.com/docs/virtualbox/boxes.html#virtualbox-guest-additions
+
+```bash
+sudo apt-get install linux-headers-$(uname -r) build-essential dkms
+mount /dev/cdrom /media
+sudo sh /media/VBoxLinuxAdditions.run
+reboot
+```
+
+## Package the box
+Just issue 
+```
+vagrant package --name my-vb-box
+``` where `my-vb-box` is the name of the VM on the VirtualBox GUI.
