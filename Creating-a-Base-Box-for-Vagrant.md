@@ -30,4 +30,10 @@ cd .ssh
 wget https://raw.githubusercontent.com/hashicorp/vagrant/master/keys/vagrant.pub -O authorized_keys
 chmod 700 .ssh
 chmod 600 .ssh/authorized_keys
+dd if=/dev/zero of=/tmp/EMPTY bs=1M
+rm /tmp/EMPTY
 ```
+
+### VirtualBox Guest Additions
+
+https://www.vagrantup.com/docs/virtualbox/boxes.html#virtualbox-guest-additions
