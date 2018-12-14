@@ -54,4 +54,12 @@ reboot
 Just issue 
 ```
 vagrant package --name my-vb-box
-``` where `my-vb-box` is the name of the VM on the VirtualBox GUI.
+``` 
+where `my-vb-box` is the name of the VM on the VirtualBox GUI.
+
+To test whether you've done a good job or not, you can add the box to the list of boxes Vagrant knows about. 
+
+```
+vagrant box add <name_of_the_box> package.box
+```
+This will allow you to launch vagrant trying to boot a basebox with name `<name_of_the_box>`.
