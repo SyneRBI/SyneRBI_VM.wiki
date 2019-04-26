@@ -41,6 +41,15 @@ The Spyder Integrated Development Environment (IDE) has of course lots of parame
 ## Running the SIRF Exercises
 The VM also contains the [SIRF exercises](https://github.com/CCPPETMR/SIRF-Exercises/). Please check the [README](https://github.com/CCPPETMR/SIRF-Exercises/blob/master/README.md).
 
+SIRF-Exercises contain also jupyter notebooks. The official VM contains a jupyter notebook server. To start you need to issue the following two commands in two separate terminal windows. 
+
+```
+gadgetron
+jupyter notebook
+```
+
+The jupyter notebook will be accessible with a browser on the host machine pointing to `http://localhost:8888` The password is `virtual`.
+
 ## Basic Python info
 
 Here is some suggested material on Python (ordered from easy to quite time-consuming).
