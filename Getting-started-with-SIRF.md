@@ -21,6 +21,9 @@ python fully_sampled_recon.py --help
 ```
 
 ## Using Spyder
+**Warning**: the SIRF 2.0.0 VM still uses Python 2 for SIRF. This creates trouble with newer spyder
+versions. We therefore use spyder 3.2. **Do not upgrade spyder**
+
 You will want to see what the demos are doing. The easiest way is to use [Spyder](https://pythonhosted.org/spyder/#). You can start this from a terminal like this
 ```bash
 cd $SIRF_PATH
