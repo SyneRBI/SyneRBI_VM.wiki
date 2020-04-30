@@ -1,9 +1,10 @@
-[CCP PETMR](http://www.ccppetmr.ac.uk]) creates software for synergistic PET-MR reconstruction. We provide a Virtual Machine (currently using VirtualBox) to make it easier to get going with our software. This Wiki gives some information on how to install and use this VM. You can download the VM itself from [our download page](http://www.ccppetmr.ac.uk/downloads).
+[CCP SyneRBI](http://www.ccpsynerbi.ac.uk]) creates software for synergistic image reconstruction, currently concentration on PET-MR.
+We provide a Virtual Machine (currently using VirtualBox) to make it easier to get going with our software. This Wiki gives some information on how to install and use this VM. You can download the VM itself from [our download page](http://www.ccpsynerbi.ac.uk/downloads).
 
-* [Installation instructions are in our INSTALL.md](https://github.com/CCPPETMR/CCPPETMR_VM/blob/master/INSTALL.md).
-* [[Basic usage of the VM|Basic-usage]]
-* [[Getting started with SIRF on the VM|Getting-started-with-SIRF]]
-* [[Extending the VM to full STIR|Extending-the-VM-to-full-STIR]]
-* [[Using the VM as a Gadgetron server|Using-VM-as-a-Gadgetron-server]]
+* [Installation instructions are in our INSTALL.md](https://github.com/SyneRBI/SyneRBI_VM/blob/master/INSTALL.md).
+* [Basic usage of the VM](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Basic-usage.md)
+* [Getting started with SIRF on the VM](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Getting-started-with-SIRF.md)
+* [Extending the VM to full STIR](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Extending-the-VM-to-full-STIR.md)
+* [Using the VM as a Gadgetron server](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Using-VM-as-a-Gadgetron-server.md)
 
 
