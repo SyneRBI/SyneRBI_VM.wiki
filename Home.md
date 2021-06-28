@@ -6,5 +6,6 @@ We provide a Virtual Machine (currently using VirtualBox) to make it easier to g
 * [Getting started with SIRF on the VM](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Getting-started-with-SIRF.md)
 * [Extending the VM to full STIR](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Extending-the-VM-to-full-STIR.md)
 * [Using the VM as a Gadgetron server](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Using-VM-as-a-Gadgetron-server.md)
+* [Updating an existing VM](https://github.com/SyneRBI/SyneRBI_VM/blob/master/documentation/Basic-usage.md#updating-your-vm)
 
 
